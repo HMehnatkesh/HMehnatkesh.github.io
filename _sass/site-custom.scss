@@ -1,0 +1,140 @@
+.justify {
+  text-align: justify;
+}
+
+.pub-entry {
+  margin-bottom: 1.4rem;
+  line-height: 1.5;
+}
+
+.pub-summary {
+  margin: 0.35rem 0 0;
+  font-size: 0.93rem;
+  opacity: 0.85;
+}
+
+.pub-bib pre {
+  margin: 0;
+  padding: 0.6rem;
+  font-size: 0.78rem;
+  white-space: pre-wrap;
+}
+
+.pub-detail {
+  .pub-summary {
+    margin: 0 0 0.45rem;
+  }
+}
+
+.pub-points-title {
+  margin: 0.5rem 0 0.15rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.pub-points {
+  margin: 0 0 0.4rem;
+  padding-left: 1.2rem;
+  font-size: 0.92rem;
+
+  li {
+    margin-bottom: 0.15rem;
+  }
+}
+
+.pub-entry.has-thumbs {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.pub-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.pub-thumbs {
+  flex: 0 0 132px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  .pub-thumb {
+    text-align: center;
+  }
+
+  a {
+    display: block;
+    text-decoration: none;
+    border-bottom: none;
+  }
+
+  img {
+    display: block;
+    width: 132px;
+    height: 96px;
+    object-fit: contain;
+    background: #fff;
+    border: 1px solid rgba(127, 127, 127, 0.3);
+    border-radius: 6px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  a:hover img {
+    transform: scale(1.04);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  span {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.72rem;
+    opacity: 0.7;
+  }
+}
+
+@media (max-width: 576px) {
+  .pub-entry.has-thumbs {
+    flex-direction: column;
+  }
+
+  .pub-thumbs {
+    flex-direction: row;
+  }
+}
+
+/* DOI, Details and BibTeX on one line under the paper */
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.9rem;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.pub-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link-color);
+  font-weight: 600;
+
+  &::before {
+    content: '\25B8';
+    display: inline-block;
+    margin-right: 0.25rem;
+    transition: transform 0.15s ease;
+  }
+
+  &[aria-expanded='true']::before {
+    transform: rotate(90deg);
+  }
+}
+
+/* The open panel, with the same blue line for Details and BibTeX */
+.pub-panel {
+  margin-top: 0.5rem;
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--link-color, #2a6db0);
+}

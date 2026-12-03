@@ -1,3 +1,10 @@
-@import "landing";
-@import "custom";
-@import "projects";
+---
+---
+
+@import 'main';
+
+/* Site styles */
+@import 'site-landing';
+@import 'site-custom';
+@import 'site-projects';
+@import 'site-colors';

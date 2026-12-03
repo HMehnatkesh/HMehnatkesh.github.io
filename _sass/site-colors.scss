@@ -1,0 +1,168 @@
+/*
+ * Brand colors taken from the site icon and the publication palette.
+ *   RPTH_Blue        #002d6a  main brand color
+ *   RPTH_Medium_Blue #005cab  links
+ *   RPTH_Red         #e31b23  small accents only
+ * Only a few elements use them, so the theme stays calm and readable.
+ */
+
+@mixin site-light {
+  --site-brand: #002d6a;
+  --site-brand-soft: rgba(0, 92, 171, 0.08);
+  --site-accent: #e31b23;
+  --site-card-top: #002d6a;
+  --site-title-color: #002d6a;
+
+  --link-color: #005cab;
+  --link-underline-color: rgba(0, 92, 171, 0.25);
+  --heading-color: #002d6a;
+  --toc-highlight: #005cab;
+  --sidebar-active-color: #002d6a;
+  --sidebar-hover-bg: rgba(0, 92, 171, 0.08);
+  --avatar-border-color: #002d6a;
+  --checkbox-checked-color: #005cab;
+  --btn-share-hover-color: #005cab;
+}
+
+@mixin site-dark {
+  --site-brand: #8fb4e3;
+  --site-brand-soft: rgba(143, 180, 227, 0.1);
+  --site-accent: #e9484e;
+  --site-card-top: #5b86c0;
+
+  --link-color: #8fb4e3;
+  --link-underline-color: rgba(143, 180, 227, 0.3);
+  --toc-highlight: #8fb4e3;
+  --sidebar-hover-bg: rgba(143, 180, 227, 0.1);
+  --avatar-border-color: #5b86c0;
+  --checkbox-checked-color: #8fb4e3;
+}
+
+html {
+  @media (prefers-color-scheme: light) {
+    &:not([data-mode]),
+    &[data-mode='light'] {
+      @include site-light;
+    }
+
+    &[data-mode='dark'] {
+      @include site-dark;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:not([data-mode]),
+    &[data-mode='dark'] {
+      @include site-dark;
+    }
+
+    &[data-mode='light'] {
+      @include site-light;
+    }
+  }
+}
+
+/* Page title with a short red line under it, like the red top of the H */
+h1.dynamic-title:not(:empty)::after {
+  content: '';
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.55rem;
+  border-radius: 2px;
+  background: var(--site-accent);
+}
+
+/* Sidebar: the name turns red on hover */
+#sidebar .site-title a:hover {
+  color: var(--site-accent);
+}
+
+/* Sidebar: the active tab icon turns red */
+#sidebar ul li.nav-item.active .nav-link i {
+  color: var(--site-accent);
+  opacity: 1;
+}
+
+/* Buttons on the home page */
+.btn-primary {
+  background-color: #002d6a;
+  border-color: #002d6a;
+
+  &:hover,
+  &:focus {
+    background-color: #005cab;
+    border-color: #005cab;
+  }
+}
+
+.btn-outline-primary {
+  color: var(--site-brand);
+  border-color: var(--site-brand);
+
+  &:hover,
+  &:focus {
+    color: #fff;
+    background-color: #002d6a;
+    border-color: #002d6a;
+  }
+}
+
+/* Cards on the home and projects pages */
+.landing .landing-card,
+.project-card {
+  border-top: 3px solid var(--site-card-top);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.landing .landing-news .news-date {
+  color: var(--site-brand);
+  opacity: 1;
+}
+
+/* Publications */
+.pub-panel {
+  border-left-color: var(--site-brand);
+}
+
+.pub-points-title,
+.pub-toggle {
+  color: var(--site-brand);
+}
+
+.pub-thumbs a:hover img {
+  border-color: var(--site-accent);
+}
+
+::selection {
+  background: rgba(0, 92, 171, 0.2);
+}
+
+/* Tables: wrap long text so the whole table fits without a scroll bar */
+.content .table-wrapper {
+  overflow-x: visible;
+
+  > table {
+    width: 100%;
+    min-width: 0;
+    table-layout: auto;
+
+    th,
+    td {
+      white-space: normal;
+      overflow-wrap: anywhere;
+      vertical-align: top;
+    }
+
+    td:first-child,
+    th:first-child {
+      white-space: nowrap;
+      font-weight: 600;
+    }
+  }
+}

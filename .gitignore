@@ -20,3 +20,9 @@ package-lock.json
 
 # Misc
 assets/js/dist
+
+# Original paper images and screenshots (kept local, not published)
+assets/img/projects/papers/
+
+# Local notes (not published)
+FIGURES_GUIDE.md

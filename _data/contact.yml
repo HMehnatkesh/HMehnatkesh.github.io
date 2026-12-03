@@ -1,7 +1,7 @@
 #  The contact options.
 - type: linkedin
   icon: "fab fa-linkedin"
-  url: 'https://ir.linkedin.com/in/h-mehnatkesh'
+  url: 'https://www.linkedin.com/in/h-mehnatkesh'
 
 - type: google scholar
   icon: "fas fa-graduation-cap"
@@ -19,7 +19,7 @@
 - type: email
   icon: "fas fa-envelope"
   noblank: true # open link in current tab
-  url: 'h.mehnatkesh@gmail.com'
+  url: 'mehnatke@ualberta.ca'
 
 - type: github
   icon: "fab fa-github"

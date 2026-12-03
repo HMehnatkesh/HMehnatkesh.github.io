@@ -76,3 +76,28 @@
 }
 
 
+
+/* Highlights list on the landing page */
+.landing {
+  .landing-section-title {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .landing-news {
+    list-style: none;
+    padding-left: 0;
+    max-width: 75ch;
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .news-date {
+      display: inline-block;
+      min-width: 3.5rem;
+      font-weight: 600;
+      opacity: 0.75;
+    }
+  }
+}

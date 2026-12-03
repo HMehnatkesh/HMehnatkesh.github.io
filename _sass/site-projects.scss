@@ -4,6 +4,11 @@
   border: 1px solid rgba(0,0,0,0.08);
   box-shadow: 0 8px 22px rgba(0,0,0,0.06);
   height: 100%;
+
+  h3 {
+    font-size: 1.15rem;
+    margin-top: 0;
+  }
 }
 
 .project-meta {
@@ -14,13 +19,4 @@
 .project-link {
   font-weight: 600;
   text-decoration: none;
-}
-
-.pub-entry {
-  margin-bottom: 1.2rem;
-}
-
-.pub-entry {
-  margin-bottom: 1.4rem;
-  line-height: 1.5;
 }

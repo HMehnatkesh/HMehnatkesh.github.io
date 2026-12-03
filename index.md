@@ -11,28 +11,29 @@ comments: false
       <h1 class="landing-name mb-2">Hossein Mehnatkesh</h1>
 
       <p class="landing-title mb-3">
-        PhD Researcher | Machine Learning & Model Predictive Control for Hydrogen-Fueled Engines
+        PhD Candidate | Machine Learning, Model Predictive Control and Reinforcement Learning
       </p>
 
       <p class="landing-mission mb-3">
-        I develop machine learning–enhanced nonlinear model predictive control methods for real-time combustion optimization,
-        emissions reduction, and safety in hydrogen-assisted energy systems at the University of Alberta.
+        I am a PhD candidate in Mechanical Engineering at the University of Alberta.
+        I build machine learning models from experimental data and use them in real-time controllers.
+        I test these controllers on a running hydrogen/diesel engine.
       </p>
 
       <ul class="landing-bullets mb-4">
-        <li>ML-enhanced NMPC and real-time control</li>
-        <li>Hydrogen–diesel dual-fuel engines</li>
-        <li>Data-driven and physics-informed modeling</li>
-        <li>Cycle-to-cycle combustion optimization</li>
-        <li>Experimental validation on multi-cylinder engines</li>
+        <li>Real-time machine learning-based model predictive control (MPC)</li>
+        <li>Physics-informed neural networks and Kolmogorov-Arnold networks</li>
+        <li>Reinforcement learning combined with predictive control</li>
+        <li>Deployment on embedded hardware (acados and dSPACE MicroAutoBox III)</li>
+        <li>Hydrogen/diesel dual-fuel engines and emissions</li>
       </ul>
 
       <div class="d-flex flex-wrap gap-2 mb-3">
-        <a class="btn btn-primary landing-btn" href="/assets/PDF/CV-HosseinMehnatkesh.pdf" target="_blank" rel="noopener">
-          Download CV
-        </a>
-        <a class="btn btn-outline-primary landing-btn" href="/publications/">
+        <a class="btn btn-primary landing-btn" href="/publications/">
           Publications
+        </a>
+        <a class="btn btn-outline-primary landing-btn" href="/projects/">
+          Research Projects
         </a>
         <a class="btn btn-outline-primary landing-btn" href="/contact/">
           Contact / Collaborate
@@ -40,26 +41,38 @@ comments: false
       </div>
 
       <p class="landing-note">
-        This site is intended for researchers, collaborators, and industry partners interested in ML-based control and energy systems.
+        This site is for researchers, collaborators and industry partners interested in machine learning and control.
+        My CV is available on request by email.
       </p>
     </div>
 
     <div class="col-12 col-lg-4 text-center">
-<img src="/assets/images/profile.png" alt="Hossein Mehnatkesh">
-
+      <img class="landing-avatar" src="/assets/images/profile.jpg" alt="Hossein Mehnatkesh">
     </div>
   </div>
+
+  <hr class="my-4"/>
+
+  <h2 class="landing-section-title">Highlights</h2>
+  <ul class="landing-news mb-4">
+    <li><span class="news-date">2026</span> Awarded the NSERC Canada Graduate Research Scholarship (Doctoral).</li>
+    <li><span class="news-date">2026</span> Selected as one of 11 doctoral students for the PhD Forum at the IFAC World Congress in Busan, Republic of Korea.</li>
+    <li><span class="news-date">2026</span> Machine learning-based MPC for combustion balancing published in <i>Control Engineering Practice</i>.</li>
+    <li><span class="news-date">2026</span> Reinforcement learning MPC paper published at IEEE CCTA in Vancouver.</li>
+    <li><span class="news-date">2026</span> Invited paper on temporal Kolmogorov-Arnold networks published in <i>Transactions of the CSME</i>.</li>
+    <li><span class="news-date">2026</span> Received the Alberta Graduate Excellence Scholarship (AGES).</li>
+  </ul>
 
   <hr class="my-4"/>
 
   <div class="row g-4 pb-3">
     <div class="col-12 col-lg-4">
       <div class="landing-card">
-        <h2 class="landing-card-title">Research Focus</h2>
+        <h2 class="landing-card-title">Research Projects</h2>
         <p class="landing-card-text">
-          Learning-based NMPC, safe constraint handling, and real-time deployment for hydrogen-assisted combustion systems.
+          Learning-based MPC on a real engine, physics-informed modeling, and earlier work in control and deep learning.
         </p>
-        <a class="landing-card-link" href="/professional-experience/">See projects →</a>
+        <a class="landing-card-link" href="/projects/">See projects →</a>
       </div>
     </div>
 
@@ -67,7 +80,7 @@ comments: false
       <div class="landing-card">
         <h2 class="landing-card-title">Publications</h2>
         <p class="landing-card-text">
-          Papers on predictive control, ML modeling, and experimental validation in engine systems.
+          Journal and conference papers on predictive control, machine learning modeling and engine experiments.
         </p>
         <a class="landing-card-link" href="/publications/">Browse publications →</a>
       </div>
@@ -75,11 +88,11 @@ comments: false
 
     <div class="col-12 col-lg-4">
       <div class="landing-card">
-        <h2 class="landing-card-title">Open-source & Code</h2>
+        <h2 class="landing-card-title">Code</h2>
         <p class="landing-card-text">
-          Reproducible tooling for data processing, model training, and MPC/RL experimentation.
+          Tools for data processing, model training and MPC/RL experiments.
         </p>
-        <a class="landing-card-link" href="https://github.com/hmehnatkesh" target="_blank" rel="noopener">
+        <a class="landing-card-link" href="https://github.com/HMehnatkesh" target="_blank" rel="noopener">
           GitHub profile →
         </a>
       </div>

@@ -20,9 +20,9 @@ timezone: America/Edmonton
 
 title:  Hossein Mehnatkesh # the main title
 
-tagline: PhD Researcher, Machine Learning Based Control #Control Engineer # it will display as the sub-title
+tagline: PhD Candidate, Machine Learning and Control # it will display as the sub-title
 
-description: &description "Machine Learning Researcher | Automotive Control System Developer"
+description: &description "PhD candidate at the University of Alberta. I build machine learning models and real-time model predictive controllers and test them on real engines."
 
 # fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
 url: "https://HMehnatkesh.github.io"
@@ -37,14 +37,14 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Hossein Mehnatkesh
-  email: h.mehnatkesh@gmail.com # change to your email address
+  email: mehnatke@ualberta.ca # change to your email address
   links:
     # The first element serves as the copyright owner's link
     # - https://twitter.com/username # change to your twitter homepage
     - https://github.com/HMehnatkesh # change to your github homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    - https://www.linkedin.com/in/H-Mehnatkesh
+    - https://www.linkedin.com/in/h-mehnatkesh
 
 google_site_verification: # fill in to your verification string
 
@@ -79,7 +79,7 @@ theme_mode: # [light|dark]
 img_cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: '/assets/images/profile.png'
+avatar: '/assets/images/profile.jpg'
 
 # boolean type, the global switch for TOC in posts.
 toc: true
@@ -182,6 +182,8 @@ exclude:
   - "*.gemspec"
   - tools
   - README.md
+  - FIGURES_GUIDE.md
+  - assets/img/projects/papers
   - CHANGELOG.md
   - LICENSE
   - rollup.config.js
