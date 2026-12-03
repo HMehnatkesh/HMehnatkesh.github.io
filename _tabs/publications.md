@@ -17,8 +17,8 @@ The full list is also on [Google Scholar](https://scholar.google.com/citations?u
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/tcsme2026-fig.png" target="_blank" rel="noopener" title="Hydrogen port injection and the two diesel direct injections. Their timings are the model inputs. Recolored from the paper."><img src="/assets/img/papers/thumbs/tcsme2026-fig.jpg" alt="Timing diagram of the hydrogen port injection and the diesel pre and main injections" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/tcsme2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/tcsme2026-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/tcsme2026-fig.png" target="_blank" rel="noopener" title="Hydrogen port injection and the two diesel direct injections. Their timings are the model inputs. Recolored from the paper."><img src="/assets/img/papers/thumbs/tcsme2026-fig.jpg" alt="Timing diagram of the hydrogen port injection and the diesel pre and main injections"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/tcsme2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/tcsme2026-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, D. Gordon, and C. R. Koch<br>
@@ -58,8 +58,8 @@ Transactions of the Canadian Society for Mechanical Engineering, 2026 (invited p
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/cep2026-fig.jpg" target="_blank" rel="noopener" title="The engine test cell, with the dynamometer, emission sensors, hydrogen line and the prototyping ECU rack (dSPACE MicroAutoBox III, Raspberry Pi and NI data acquisition). Figure from the paper."><img src="/assets/img/papers/thumbs/cep2026-fig.jpg" alt="Photos of the six-cylinder engine test cell with labeled sensors and the prototyping ECU rack" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/cep2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cep2026-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cep2026-fig.jpg" target="_blank" rel="noopener" title="The engine test cell, with the dynamometer, emission sensors, hydrogen line and the prototyping ECU rack (dSPACE MicroAutoBox III, Raspberry Pi and NI data acquisition). Figure from the paper."><img src="/assets/img/papers/thumbs/cep2026-fig.jpg" alt="Photos of the six-cylinder engine test cell with labeled sensors and the prototyping ECU rack"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cep2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cep2026-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, J. Kheyrollahi, D. Gordon, and C. R. Koch<br>
@@ -100,8 +100,8 @@ Control Engineering Practice, 2026.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/ijhe2025-fig.png" target="_blank" rel="noopener" title="The data-driven predictive controller. It tracks an IMEP reference and sets the injections of the engine. Recolored from the paper."><img src="/assets/img/papers/thumbs/ijhe2025-fig.jpg" alt="Block diagram of the data-driven predictive controller and the engine" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/ijhe2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ijhe2025-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ijhe2025-fig.png" target="_blank" rel="noopener" title="The data-driven predictive controller. It tracks an IMEP reference and sets the injections of the engine. Recolored from the paper."><img src="/assets/img/papers/thumbs/ijhe2025-fig.jpg" alt="Block diagram of the data-driven predictive controller and the engine"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ijhe2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ijhe2025-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, D. Gordon, and C. R. Koch<br>
@@ -141,8 +141,8 @@ International Journal of Hydrogen Energy, 2025.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/cep2025-fig.png" target="_blank" rel="noopener" title="The DNN-based nonlinear MPC. The acados solver uses the DNN model to compute the injection commands every engine cycle. Recolored from the paper."><img src="/assets/img/papers/thumbs/cep2025-fig.jpg" alt="Block diagram of the DNN-based nonlinear MPC with the acados solver and the engine" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/cep2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cep2025-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cep2025-fig.png" target="_blank" rel="noopener" title="The DNN-based nonlinear MPC. The acados solver uses the DNN model to compute the injection commands every engine cycle. Recolored from the paper."><img src="/assets/img/papers/thumbs/cep2025-fig.jpg" alt="Block diagram of the DNN-based nonlinear MPC with the acados solver and the engine"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cep2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cep2025-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, A. Winkler, E. Sperling, J. Kheyrollahi, M. Shahbakhti, D. Gordon, and C. R. Koch<br>
@@ -183,8 +183,8 @@ Control Engineering Practice, 2025.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/eswa2023-fig.png" target="_blank" rel="noopener" title="The IACO-ResNet framework, from the MRI dataset to the optimized network. Recolored from the paper."><img src="/assets/img/papers/thumbs/eswa2023-fig.jpg" alt="Diagram of the IACO-ResNet framework from MRI dataset to optimized network" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/eswa2023-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/eswa2023-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/eswa2023-fig.png" target="_blank" rel="noopener" title="The IACO-ResNet framework, from the MRI dataset to the optimized network. Recolored from the paper."><img src="/assets/img/papers/thumbs/eswa2023-fig.jpg" alt="Diagram of the IACO-ResNet framework from MRI dataset to optimized network"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/eswa2023-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/eswa2023-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, S. M. J. Jalali, A. Khosravi, and S. Nahavandi<br>
@@ -223,8 +223,8 @@ Expert Systems with Applications, 2023.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/sensors2020-fig.png" target="_blank" rel="noopener" title="The DNN as a virtual sensor. It takes images of the transparent fuel cell and returns the water coverage ratio. Recolored from the paper."><img src="/assets/img/papers/thumbs/sensors2020-fig.jpg" alt="Diagram of fuel cell images going into a deep neural network that outputs water coverage ratio" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/sensors2020-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/sensors2020-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/sensors2020-fig.png" target="_blank" rel="noopener" title="The DNN as a virtual sensor. It takes images of the transparent fuel cell and returns the water coverage ratio. Recolored from the paper."><img src="/assets/img/papers/thumbs/sensors2020-fig.jpg" alt="Diagram of fuel cell images going into a deep neural network that outputs water coverage ratio"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/sensors2020-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/sensors2020-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, A. Alasty, M. Boroushaki, M. H. Khodsiani, M. R. Hasheminasab, and M. J. Kermani<br>
@@ -268,8 +268,8 @@ IEEE Sensors Journal, 2020.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/ccta2026-fig.png" target="_blank" rel="noopener" title="The RL-MPC structure. The RL agent either shifts the MPC setpoint or adds to its control input. Recolored from the paper."><img src="/assets/img/papers/thumbs/ccta2026-fig.jpg" alt="Block diagram of reinforcement learning combined with model predictive control" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/ccta2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ccta2026-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ccta2026-fig.png" target="_blank" rel="noopener" title="The RL-MPC structure. The RL agent either shifts the MPC setpoint or adds to its control input. Recolored from the paper."><img src="/assets/img/papers/thumbs/ccta2026-fig.jpg" alt="Block diagram of reinforcement learning combined with model predictive control"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ccta2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ccta2026-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, D. Gordon, and C. R. Koch<br>
@@ -308,8 +308,8 @@ IEEE Sensors Journal, 2020.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/ifacwc2026-fig.png" target="_blank" rel="noopener" title="The LSTM-based nonlinear MPC used for combustion balancing"><img src="/assets/img/papers/thumbs/ifacwc2026-fig.jpg" alt="Block diagram of the LSTM-based nonlinear MPC with the acados solver and the engine" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/ifacwc2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ifacwc2026-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ifacwc2026-fig.png" target="_blank" rel="noopener" title="The LSTM-based nonlinear MPC used for combustion balancing"><img src="/assets/img/papers/thumbs/ifacwc2026-fig.jpg" alt="Block diagram of the LSTM-based nonlinear MPC with the acados solver and the engine"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ifacwc2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ifacwc2026-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, J. Kheyrollahi, D. Gordon, and C. R. Koch<br>
@@ -347,8 +347,8 @@ IFAC World Congress, Busan, Republic of Korea, 2026. Published through the congr
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/ifac2025-fig.png" target="_blank" rel="noopener" title="The three base networks (DNN, KAN and KAN-DNN) and their PINN versions with the physics loss. Recolored from the paper."><img src="/assets/img/papers/thumbs/ifac2025-fig.jpg" alt="Diagrams of DNN, KAN and KAN-DNN networks with their physics-informed versions" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/ifac2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ifac2025-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ifac2025-fig.png" target="_blank" rel="noopener" title="The three base networks (DNN, KAN and KAN-DNN) and their PINN versions with the physics loss. Recolored from the paper."><img src="/assets/img/papers/thumbs/ifac2025-fig.jpg" alt="Diagrams of DNN, KAN and KAN-DNN networks with their physics-informed versions"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/ifac2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/ifac2025-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, D. Gordon, and C. R. Koch<br>
@@ -388,8 +388,8 @@ IFAC World Congress, Busan, Republic of Korea, 2026. Published through the congr
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/csme2025-fig.png" target="_blank" rel="noopener" title="The temporal KAN. Past cycles go in, and the next IMEP and NOx come out. Recolored from the paper."><img src="/assets/img/papers/thumbs/csme2025-fig.jpg" alt="Diagram of the temporal Kolmogorov-Arnold network architecture" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/csme2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/csme2025-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/csme2025-fig.png" target="_blank" rel="noopener" title="The temporal KAN. Past cycles go in, and the next IMEP and NOx come out. Recolored from the paper."><img src="/assets/img/papers/thumbs/csme2025-fig.jpg" alt="Diagram of the temporal Kolmogorov-Arnold network architecture"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/csme2025-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/csme2025-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, D. Gordon, and C. R. Koch<br>
@@ -426,7 +426,7 @@ Canadian Society for Mechanical Engineering (CSME), Montréal, Canada, 2025.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/isme2019-fig.jpg" target="_blank" rel="noopener" title="The driving simulator used in this study"><img src="/assets/img/papers/thumbs/isme2019-fig.jpg" alt="The driving simulator used for parallel park training" loading="lazy"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/isme2019-fig.jpg" target="_blank" rel="noopener" title="The driving simulator used in this study"><img src="/assets/img/papers/thumbs/isme2019-fig.jpg" alt="The driving simulator used for parallel park training"></a><span>Figure</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b> and A. Nahvi<br>
@@ -456,8 +456,8 @@ ISME27 Conference, 2019.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/cics2026-fig.png" target="_blank" rel="noopener" title="Hydrogen port injection and the diesel pre and main injections used in the tests. Recolored from the paper."><img src="/assets/img/papers/thumbs/cics2026-fig.jpg" alt="Timing diagram of hydrogen injection and diesel pre and main injections" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/cics2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cics2026-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cics2026-fig.png" target="_blank" rel="noopener" title="Hydrogen port injection and the diesel pre and main injections used in the tests. Recolored from the paper."><img src="/assets/img/papers/thumbs/cics2026-fig.jpg" alt="Timing diagram of hydrogen injection and diesel pre and main injections"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cics2026-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cics2026-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 S. Leichsenring, <b>H. Mehnatkesh</b>, D. Gordon, and C. R. Koch<br>
@@ -494,8 +494,8 @@ Combustion Institute, Canadian Section (CICS), Concordia University, Montréal, 
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/cics2024-emission-fig.png" target="_blank" rel="noopener" title="The DNN engine model, with eight inputs and four outputs. Recolored from the paper."><img src="/assets/img/papers/thumbs/cics2024-emission-fig.jpg" alt="Diagram of the DNN with eight inputs and four outputs" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/cics2024-emission-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cics2024-emission-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cics2024-emission-fig.png" target="_blank" rel="noopener" title="The DNN engine model, with eight inputs and four outputs. Recolored from the paper."><img src="/assets/img/papers/thumbs/cics2024-emission-fig.jpg" alt="Diagram of the DNN with eight inputs and four outputs"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cics2024-emission-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cics2024-emission-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 <b>H. Mehnatkesh</b>, E. Sperling, J. Kheyrollahi, M. Shahbakhti, D. Gordon, and C. R. Koch<br>
@@ -531,8 +531,8 @@ Combustion Institute, Canadian Section (CICS), Ontario, Canada, 2024.<br>
 
 <div class="pub-entry has-thumbs">
 <div class="pub-thumbs">
-<div class="pub-thumb"><a href="/assets/img/papers/cics2024-slip-fig.png" target="_blank" rel="noopener" title="In-cylinder pressure for four diesel injection timings, with 6% and 8% hydrogen in the intake air"><img src="/assets/img/papers/thumbs/cics2024-slip-fig.jpg" alt="In-cylinder pressure curves for four diesel injection timings" loading="lazy"></a><span>Figure</span></div>
-<div class="pub-thumb"><a href="/assets/img/papers/cics2024-slip-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cics2024-slip-abstract.jpg" alt="First page and abstract of the paper" loading="lazy"></a><span>First page</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cics2024-slip-fig.png" target="_blank" rel="noopener" title="In-cylinder pressure for four diesel injection timings, with 6% and 8% hydrogen in the intake air"><img src="/assets/img/papers/thumbs/cics2024-slip-fig.jpg" alt="In-cylinder pressure curves for four diesel injection timings"></a><span>Figure</span></div>
+<div class="pub-thumb"><a href="/assets/img/papers/cics2024-slip-abstract.jpg" target="_blank" rel="noopener" title="First page and abstract of the paper"><img src="/assets/img/papers/thumbs/cics2024-slip-abstract.jpg" alt="First page and abstract of the paper"></a><span>First page</span></div>
 </div>
 <div class="pub-body">
 E. Sperling, <b>H. Mehnatkesh</b>, J. Kheyrollahi, C. R. Koch, and D. Gordon<br>
